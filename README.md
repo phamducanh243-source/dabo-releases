@@ -22,12 +22,32 @@ Guides (14 languages): https://dabotech.ai/docs/install/ · Support: support@dab
 **Requirements:** NVIDIA GPU with 16 GB VRAM or more (or an Apple silicon Mac), at least 80 GB of free disk space, Internet during installation.
 The **Free** plan never expires (5 users, 100 documents). Upgrade to Pro, Max or Ultra by loading a license file — no reinstall.
 Guides: [Installation](https://dabotech.ai/docs/install/en.html) · [Administration](https://dabotech.ai/docs/admin/en.html) · [User guide](https://dabotech.ai/docs/user/en.html)
+
+New to local AI? Start here:
+- [What local AI is, and which computers can run it](https://dabotech.ai/en/local-ai)
+- [Download local AI for Windows, macOS and Linux](https://dabotech.ai/en/download-local-ai)
+- [How to run AI locally on your computer, step by step](https://dabotech.ai/en/run-ai-locally-on-your-computer)
+- [Offline AI: what works without Internet](https://dabotech.ai/en/offline-ai-without-internet)
+- [Local AI vs. cloud AI: how to choose](https://dabotech.ai/en/local-ai-vs-cloud-ai)
+- [Local AI agents for business](https://dabotech.ai/en/local-ai-agent-for-business)
+
+Videos: [DABO AI on YouTube](https://www.youtube.com/@dabotechnologies)
+
 This repository only hosts the DABO AI installers. It does not contain source code.
 
 ## Tiếng Việt
 **Yêu cầu:** card NVIDIA từ 16 GB VRAM (hoặc Mac chip Apple), ổ trống từ 80 GB, có Internet trong lúc cài.
 Bản **Free** dùng mãi mãi (5 người dùng, 100 tài liệu). Nâng lên Pro, Max, Ultra chỉ cần nạp file license — không phải cài lại.
 Hướng dẫn: [Cài đặt](https://dabotech.ai/docs/install/vi.html) · [Quản trị](https://dabotech.ai/docs/admin/vi.html) · [Sử dụng](https://dabotech.ai/docs/user/vi.html)
+
+Mới tìm hiểu Local AI? Bắt đầu từ đây:
+- [Local AI là gì, máy nào chạy được](https://dabotech.ai/local-ai)
+- [Tải Local AI cho Windows, macOS, Linux](https://dabotech.ai/tai-local-ai)
+- [Cách cài AI trên máy tính, từng bước](https://dabotech.ai/cach-cai-ai-tren-may-tinh)
+- [AI offline: việc gì không cần Internet](https://dabotech.ai/ai-offline-khong-can-internet)
+- [Local AI và Cloud AI: nên chọn loại nào](https://dabotech.ai/local-ai-va-cloud-ai)
+- [AI Agent nội bộ cho doanh nghiệp](https://dabotech.ai/ai-agent-noi-bo-cho-doanh-nghiep)
+
 Repo này chỉ dùng để phát hành bộ cài DABO AI, không chứa mã nguồn.
 
 ## Deutsch
